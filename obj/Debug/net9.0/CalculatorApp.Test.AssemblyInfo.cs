@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CalculatorApp.Test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4471f0edb3da52508e986cc657cde9e5331cad0f")]
 [assembly: System.Reflection.AssemblyProductAttribute("CalculatorApp.Test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CalculatorApp.Test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
